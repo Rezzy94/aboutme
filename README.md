@@ -1,7 +1,7 @@
-<h1 align="center">Rezzy Eko Caraka</h1>
+<h1 align="center">Prof. Ir. Rezzy Eko Caraka, M.Sc.(RES), Ph.D.</h1>
 
 <p align="center">
-  <b>Statistical machine learning · GeoAI · hierarchical likelihood · space weather</b><br>
+  <b>Statistical ML · GeoAI · SDGs · Multidisciplinary · Public Policy</b><br>
   Researcher, National Research and Innovation Agency (BRIN), Indonesia ·
   Research Professor, Chaoyang University of Technology, Taiwan
 </p>
